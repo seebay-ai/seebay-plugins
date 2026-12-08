@@ -1,0 +1,9 @@
+{
+  "name": "seebay-rights",
+  "version": "1.0.0",
+  "description": "连接 SeeBay 版权（正式环境 https://mcp.seebay.cn/rights），内置批量确权与画布出片到授权上架两个 Skill；花钱前先报价确认，本人完成刷脸、签字和付款。",
+  "author": {
+    "name": "SeeBay"
+  },
+  "homepage": "https://dreammaker.seebay.cn/mcp"
+}

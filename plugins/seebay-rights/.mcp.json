@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "seebay-rights": {
+      "type": "http",
+      "url": "https://mcp.seebay.cn/rights"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "seebay-plugins",
+  "description": "SeeBay 插件市场：画布与版权",
+  "owner": {
+    "name": "SeeBay"
+  },
+  "plugins": [
+    {
+      "name": "seebay-canvas",
+      "description": "连接 SeeBay 无限画布（正式环境 https://mcp.seebay.cn/canvas），内置短剧创作全流程 Skill（剧本→分镜→出图/出片→免费剪辑合成导出→上传，花钱前先报价确认）。",
+      "author": {
+        "name": "SeeBay"
+      },
+      "source": "./plugins/seebay-canvas",
+      "category": "productivity",
+      "homepage": "https://dreammaker.seebay.cn/mcp"
+    },
+    {
+      "name": "seebay-rights",
+      "description": "连接 SeeBay 版权（正式环境 https://mcp.seebay.cn/rights），内置批量确权与画布出片到授权上架两个 Skill；花钱前先报价确认，本人完成刷脸、签字和付款。",
+      "author": {
+        "name": "SeeBay"
+      },
+      "source": "./plugins/seebay-rights",
+      "category": "productivity",
+      "homepage": "https://dreammaker.seebay.cn/mcp"
+    }
+  ]
+}

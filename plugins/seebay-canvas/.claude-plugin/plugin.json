@@ -1,0 +1,9 @@
+{
+  "name": "seebay-canvas",
+  "version": "1.0.0",
+  "description": "连接 SeeBay 无限画布（正式环境 https://mcp.seebay.cn/canvas），提供个人与团队画布管理、剧本分镜、资产与主体整理、免费剪辑合成导出、本地素材上传及报价确认后的 AI 生成与画质增强能力。",
+  "author": {
+    "name": "SeeBay"
+  },
+  "homepage": "https://dreammaker.seebay.cn/mcp"
+}

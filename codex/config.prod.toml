@@ -1,0 +1,8 @@
+# SeeBay 画布与 SeeBay 版权 MCP · 正式环境配置（追加至 ~/.codex/config.toml）
+# 不含任何密钥；首次调用会通过浏览器完成 SeeBay OAuth 2.1 授权。
+
+[mcp_servers.seebay-canvas]
+url = "https://mcp.seebay.cn/canvas"
+
+[mcp_servers.seebay-rights]
+url = "https://mcp.seebay.cn/rights"
